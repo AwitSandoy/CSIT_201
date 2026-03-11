@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>     
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('urban_loft_teal_background.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+        }
+
+        gmp-map {
+            height: 100%;
+        }
+    
+    /* Make the body full-screen for the map */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+
+    <script
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA6myHzS10YXdcazAFalmXvDkrYCp5cLc8&libraries=maps,marker&v=weekly"
+        defer>
+    </script>   
+
+    <script type="module" src="./index.js"></script>
+</head>
+
+<body class="iframe-body">
+    <h2>Our Story</h2>
+    <p>
+        The word <strong>Sariwa</strong> means "Fresh." At Sariwa Project, we believe that staying hydrated should be a simple, stylish, and refreshing part of your day.
+    </p>
+
+    <h2>Our Mission</h2>
+    <p>
+        We are dedicated to bringing freshness and simplicity to everyday hydration by creating thoughtfully designed bottles and tumblers built for modern lifestyles.
+    </p>
+
+    <h2>Why We Do It</h2>
+    <p>
+        We believe in quality over quantity. Every product we craft is made for durability and convenience, helping you reduce single-use plastic while keeping your favorite drinks at the perfect temperature.
+    </p>
+    
+    <p><em>Freshness in every sip. Freshness in every step.</em></p>
+    
+    <h2>Where You Can Find Us</h2>
+
+    <gmp-map
+    center="47.6062, -122.3321" 
+    zoom="12"
+    map-id="DEMO_MAP_ID">
+    
+    <gmp-advanced-marker
+        position="47.6205, -122.3493"
+        title="Seattle, WA">
+        
+        <gmp-pin
+            background="#EA4335" 
+            glyph-color="#B31412" 
+            border-color="#B31412">
+        </gmp-pin>
+        
+    </gmp-advanced-marker>
+    
+    </gmp-map>
+</body>
+</html>
